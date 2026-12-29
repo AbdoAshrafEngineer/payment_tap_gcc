@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <!-- https://developers.tap.company/reference/charges
+
+         Local debit networks are restricted by currency only. They are not restricted by country
+         because many of their card holders have a billing address in another country. -->
+
+    <!-- === PRIMARY PAYMENT METHODS === -->
+
+    <record id="payment_method_mada" model="payment.method">
+        <field name="name">mada</field>
+        <field name="code">mada</field>
+        <field name="sequence">5</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/mada.png"/>
+        <field name="support_refund">partial</field>
+        <field name="supported_currency_ids" eval="[Command.set([ref('base.SAR')])]"/>
+    </record>
+
+    <record id="payment_method_knet" model="payment.method">
+        <field name="name">KNET</field>
+        <field name="code">knet</field>
+        <field name="sequence">5</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/knet.png"/>
+        <field name="support_refund">partial</field>
+        <field name="supported_currency_ids" eval="[Command.set([ref('base.KWD')])]"/>
+    </record>
+
+    <record id="payment_method_benefit" model="payment.method">
+        <field name="name">Benefit</field>
+        <field name="code">benefit</field>
+        <field name="sequence">5</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/benefit.png"/>
+        <field name="support_refund">partial</field>
+        <field name="supported_currency_ids" eval="[Command.set([ref('base.BHD')])]"/>
+    </record>
+
+    <record id="payment_method_naps" model="payment.method">
+        <field name="name">NAPS / QPay</field>
+        <field name="code">naps</field>
+        <field name="sequence">5</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/naps.png"/>
+        <field name="support_refund">partial</field>
+        <field name="supported_currency_ids" eval="[Command.set([ref('base.QAR')])]"/>
+    </record>
+
+    <record id="payment_method_omannet" model="payment.method">
+        <field name="name">OmanNet</field>
+        <field name="code">omannet</field>
+        <field name="sequence">5</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/omannet.png"/>
+        <field name="support_refund">partial</field>
+        <field name="supported_currency_ids" eval="[Command.set([ref('base.OMR')])]"/>
+    </record>
+
+    <record id="payment_method_card" model="payment.method">
+        <field name="name">Card</field>
+        <field name="code">card</field>
+        <field name="sequence">10</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/card.png"/>
+        <field name="support_refund">partial</field>
+    </record>
+
+    <record id="payment_method_apple_pay" model="payment.method">
+        <field name="name">Apple Pay</field>
+        <field name="code">apple_pay</field>
+        <field name="sequence">20</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/apple_pay.png"/>
+        <field name="support_refund">partial</field>
+    </record>
+
+    <record id="payment_method_google_pay" model="payment.method">
+        <field name="name">Google Pay</field>
+        <field name="code">google_pay</field>
+        <field name="sequence">20</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/google_pay.png"/>
+        <field name="support_refund">partial</field>
+    </record>
+
+    <record id="payment_method_stcpay" model="payment.method">
+        <field name="name">STC Pay</field>
+        <field name="code">stcpay</field>
+        <field name="sequence">20</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/stcpay.png"/>
+        <field name="support_refund">partial</field>
+        <field name="supported_currency_ids" eval="[Command.set([ref('base.SAR')])]"/>
+    </record>
+
+    <record id="payment_method_tabby" model="payment.method">
+        <field name="name">Tabby</field>
+        <field name="code">tabby</field>
+        <field name="sequence">30</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/tabby.png"/>
+        <field name="support_refund">partial</field>
+        <field name="supported_currency_ids"
+               eval="[Command.set([ref('base.SAR'), ref('base.AED'), ref('base.KWD')])]"/>
+    </record>
+
+    <record id="payment_method_tamara" model="payment.method">
+        <field name="name">Tamara</field>
+        <field name="code">tamara</field>
+        <field name="sequence">30</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/tamara.png"/>
+        <field name="support_refund">partial</field>
+        <field name="supported_currency_ids"
+               eval="[Command.set([ref('base.SAR'), ref('base.AED')])]"/>
+    </record>
+
+    <!-- Redirects to a page listing every payment method enabled on the Tap account. -->
+    <record id="payment_method_tap" model="payment.method">
+        <field name="name">All Payment Methods (Tap)</field>
+        <field name="code">tap</field>
+        <field name="sequence">40</field>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment_tap_gcc/static/description/icon.png"/>
+        <field name="support_refund">partial</field>
+    </record>
+
+    <!-- === PAYMENT METHOD BRANDS === -->
+
+    <record id="payment_method_visa" model="payment.method">
+        <field name="name">VISA</field>
+        <field name="code">visa</field>
+        <field name="sequence">50</field>
+        <field name="primary_payment_method_id" ref="payment_tap_gcc.payment_method_card"/>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/visa.png"/>
+    </record>
+
+    <record id="payment_method_mastercard" model="payment.method">
+        <field name="name">MasterCard</field>
+        <field name="code">mastercard</field>
+        <field name="sequence">50</field>
+        <field name="primary_payment_method_id" ref="payment_tap_gcc.payment_method_card"/>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/mastercard.png"/>
+    </record>
+
+    <record id="payment_method_amex" model="payment.method">
+        <field name="name">American Express</field>
+        <field name="code">amex</field>
+        <field name="sequence">60</field>
+        <field name="primary_payment_method_id" ref="payment_tap_gcc.payment_method_card"/>
+        <field name="provider_id" ref="payment_tap_gcc.payment_provider_tap"/>
+        <field name="image" type="bytes" file="payment/static/img/amex.png"/>
+    </record>
+
+</odoo>

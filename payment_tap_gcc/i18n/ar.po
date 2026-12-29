@@ -1,0 +1,291 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* payment_tap_gcc
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 19:46+0000\n"
+"PO-Revision-Date: 2026-12-29 19:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_tap
+msgid "All Payment Methods (Tap)"
+msgstr "جميع طرق الدفع (Tap)"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_amex
+msgid "American Express"
+msgstr "أمريكان إكسبريس"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_apple_pay
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_benefit
+msgid "Benefit"
+msgstr "بنفت"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_card
+msgid "Card"
+msgstr "البطاقة"
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields,field_description:payment_tap_gcc.field_payment_provider__code
+msgid "Code"
+msgstr "الكود"
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_transaction.py:0
+msgid "Customer"
+msgstr "عميل"
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields,field_description:payment_tap_gcc.field_payment_provider__display_name
+#: model:ir.model.fields,field_description:payment_tap_gcc.field_payment_transaction__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: payment_tap_gcc
+#: model:ir.module.module,summary:base.module_payment_tap_gcc
+msgid ""
+"Free Tap Payments gateway for Saudi Arabia, UAE, Kuwait, Bahrain, Qatar and "
+"Oman: cards, mada, KNET, Benefit, NAPS/QPay, OmanNet, refunds and signed "
+"webhooks."
+msgstr ""
+"بوابة الدفع تاب مجانًا للسعودية والإمارات والكويت والبحرين وقطر وعمان: "
+"البطاقات ومدى وكي نت وبنفت ونابس/QPay وعمان نت، مع الاسترداد وإشعارات موقعة."
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_google_pay
+msgid "Google Pay"
+msgstr "Google Pay"
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields,field_description:payment_tap_gcc.field_payment_provider__id
+#: model:ir.model.fields,field_description:payment_tap_gcc.field_payment_transaction__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_knet
+msgid "KNET"
+msgstr "كي نت"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_mastercard
+msgid "MasterCard"
+msgstr "ماستركارد"
+
+#. module: payment_tap_gcc
+#: model_terms:ir.ui.view,arch_db:payment_tap_gcc.payment_provider_form
+msgid "Merchant ID"
+msgstr "معرف التاجر"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_naps
+msgid "NAPS / QPay"
+msgstr "نابس / QPay"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_omannet
+msgid "OmanNet"
+msgstr "عمان نت"
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields,help:payment_tap_gcc.field_payment_provider__tap_merchant_id
+msgid ""
+"Only needed if your Tap account has several merchant IDs, for example one "
+"per country."
+msgstr ""
+"مطلوب فقط إذا كان حسابك في Tap يحتوي على عدة معرفات للتاجر، مثلًا معرف لكل "
+"دولة."
+
+#. module: payment_tap_gcc
+#: model_terms:ir.ui.view,arch_db:payment_tap_gcc.payment_provider_form
+msgid "Optional"
+msgstr "اختياري"
+
+#. module: payment_tap_gcc
+#: model:ir.model,name:payment_tap_gcc.model_payment_provider
+msgid "Payment Provider"
+msgstr "مزود الدفع"
+
+#. module: payment_tap_gcc
+#: model:ir.module.module,shortdesc:base.module_payment_tap_gcc
+msgid "Tap Payments Gateway"
+msgstr "بوابة تاب للمدفوعات"
+
+#. module: payment_tap_gcc
+#: model:ir.model,name:payment_tap_gcc.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "معاملة الدفع"
+
+#. module: payment_tap_gcc
+#: model:ir.actions.server,name:payment_tap_gcc.synchronize_cron_ir_actions_server
+msgid "Payment: Synchronize Tap Transactions"
+msgstr "الدفع: مزامنة معاملات Tap"
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_transaction.py:0
+msgid "Received data with invalid payment status: %s."
+msgstr "تم استلام بيانات بحالة دفع غير صالحة: %s."
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_stcpay
+msgid "STC Pay"
+msgstr "STC Pay"
+
+#. module: payment_tap_gcc
+#: model_terms:ir.ui.view,arch_db:payment_tap_gcc.payment_provider_form
+msgid "Secret Key"
+msgstr "المفتاح السري"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_tabby
+msgid "Tabby"
+msgstr "تابي"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_tamara
+msgid "Tamara"
+msgstr "تمارا"
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields,field_description:payment_tap_gcc.field_payment_provider__tap_merchant_id
+msgid "Tap Merchant ID"
+msgstr "معرف التاجر في Tap"
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields.selection,name:payment_tap_gcc.selection__payment_provider__code__tap
+#: model:payment.provider,name:payment_tap_gcc.payment_provider_tap
+msgid "Tap Payments"
+msgstr "تاب للمدفوعات"
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields,field_description:payment_tap_gcc.field_payment_provider__tap_secret_key
+msgid "Tap Secret Key"
+msgstr "المفتاح السري لـ Tap"
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_transaction.py:0
+msgid "Tap did not return a payment page. %s"
+msgstr "لم تُرجع Tap صفحة دفع. %s"
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_provider.py:0
+msgid "Tap returned an invalid response."
+msgstr "أرجعت Tap استجابة غير صالحة."
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_provider.py:0
+msgid ""
+"The Tap secret key must start with %(prefix)s when the provider is in "
+"%(mode)s mode."
+msgstr ""
+"يجب أن يبدأ المفتاح السري لـ Tap بـ %(prefix)s عندما يكون المزود في وضع "
+"%(mode)s."
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_transaction.py:0
+msgid ""
+"The amount is lower than the minimum of %(amount)s %(currency)s accepted by "
+"Tap."
+msgstr "المبلغ أقل من الحد الأدنى الذي تقبله Tap وهو %(amount)s %(currency)s."
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_transaction.py:0
+msgid "The payment data don't match the type of transaction."
+msgstr "بيانات الدفع لا تتطابق مع نوع المعاملة."
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_transaction.py:0
+msgid "The refund %s is already registered in Odoo."
+msgstr "عملية الاسترداد %s مسجلة بالفعل في أودو."
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_provider.py:0
+msgid "The secret key of Tap is not set."
+msgstr "لم يتم إدخال المفتاح السري لـ Tap."
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields,help:payment_tap_gcc.field_payment_provider__tap_secret_key
+msgid ""
+"The secret key of your Tap account: sk_test_... in test mode, sk_live_... in"
+" live mode. It is also used to check the authenticity of the notifications "
+"sent by Tap."
+msgstr ""
+"المفتاح السري لحسابك في Tap: ‏sk_test_... في وضع الاختبار و sk_live_... في "
+"الوضع الفعلي. يُستخدم أيضًا للتحقق من صحة الإشعارات المرسلة من Tap."
+
+#. module: payment_tap_gcc
+#: model:ir.model.fields,help:payment_tap_gcc.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr "الكود التقني لمزود الدفع هذا."
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_visa
+msgid "VISA"
+msgstr "فيزا"
+
+#. module: payment_tap_gcc
+#: model_terms:payment.provider,auth_msg:payment_tap_gcc.payment_provider_tap
+msgid "Your payment has been authorized."
+msgstr "تم تفويض عملية الدفع."
+
+#. module: payment_tap_gcc
+#: model_terms:payment.provider,cancel_msg:payment_tap_gcc.payment_provider_tap
+msgid "Your payment has been cancelled."
+msgstr "تم إلغاء عملية الدفع."
+
+#. module: payment_tap_gcc
+#: model_terms:payment.provider,pending_msg:payment_tap_gcc.payment_provider_tap
+msgid "Your payment has been processed but is waiting for approval."
+msgstr "تمت معالجة عملية الدفع ولكنها في انتظار الموافقة."
+
+#. module: payment_tap_gcc
+#: model_terms:payment.provider,done_msg:payment_tap_gcc.payment_provider_tap
+msgid "Your payment has been processed."
+msgstr "تمت معالجة عملية الدفع."
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_provider.py:0
+msgid "live"
+msgstr "الفعلي"
+
+#. module: payment_tap_gcc
+#: model:payment.method,name:payment_tap_gcc.payment_method_mada
+msgid "mada"
+msgstr "مدى"
+
+#. module: payment_tap_gcc
+#: model_terms:ir.ui.view,arch_db:payment_tap_gcc.payment_provider_form
+msgid "sk_test_... or sk_live_..."
+msgstr "sk_test_... أو sk_live_..."
+
+#. module: payment_tap_gcc
+#. odoo-python
+#: code:addons/payment_tap_gcc/models/payment_provider.py:0
+msgid "test"
+msgstr "الاختبار"
